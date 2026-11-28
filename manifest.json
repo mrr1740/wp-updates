@@ -632,7 +632,30 @@
           "tag": "crawler-data-hub-v0.1.8"
         }
       ]
+    },
+    {
+      "slug": "shared-inbox",
+      "name": "共用收件",
+      "type": "plugin",
+      "description": "每站一個的獨立收件外掛：接收收件程式送來的稿件、發布、更新同一篇、排程、回報狀態。只用本站收件金鑰驗證，不需要任何 AI 金鑰。",
+      "listed": true,
+      "latest": "1.0.4",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "status": "active",
+          "released": 1795890927,
+          "notes": "",
+          "requires": "6.0",
+          "requires_php": "7.4",
+          "tested": "",
+          "sha256": "c8cb8cd4ee6c690ab7f7eb27a38bb1ba4614683d329ef1d488bc453aa6155000",
+          "size": 60507,
+          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/shared-inbox-v1.0.4/shared-inbox-1.0.4.zip",
+          "tag": "shared-inbox-v1.0.4"
+        }
+      ]
     }
   ],
-  "generated": "2026-11-20T14:16:01Z"
+  "generated": "2026-11-28T18:35:27Z"
 }
