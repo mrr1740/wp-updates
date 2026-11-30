@@ -7,7 +7,7 @@
       "type": "plugin",
       "description": "歷史網址發現、資產修復、相關文章、分類標籤、入口頁與服務連線。",
       "listed": true,
-      "latest": "0.8.2",
+      "latest": "0.8.3",
       "versions": [
         {
           "version": "0.8.1",
@@ -34,6 +34,19 @@
           "size": 284019,
           "download_url": "https://github.com/mrr1740/wp-updates/releases/download/site-asset-toolkit-v0.8.2/site-asset-toolkit-0.8.2.zip",
           "tag": "site-asset-toolkit-v0.8.2"
+        },
+        {
+          "version": "0.8.3",
+          "status": "active",
+          "released": 1796037272,
+          "notes": "",
+          "requires": "6.4",
+          "requires_php": "7.4",
+          "tested": "",
+          "sha256": "b14dcd73ac33ac265a700e0c2f49e0edaafddc2f6db2ab4a8ac203869718d7f1",
+          "size": 288625,
+          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/site-asset-toolkit-v0.8.3/site-asset-toolkit-0.8.3.zip",
+          "tag": "site-asset-toolkit-v0.8.3"
         }
       ]
     },
@@ -657,5 +670,5 @@
       ]
     }
   ],
-  "generated": "2026-11-28T18:35:27Z"
+  "generated": "2026-11-30T11:14:32Z"
 }
