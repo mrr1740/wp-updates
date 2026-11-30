@@ -10,19 +10,6 @@
       "latest": "0.8.3",
       "versions": [
         {
-          "version": "0.8.1",
-          "status": "active",
-          "released": 1795103611,
-          "notes": "",
-          "requires": "6.4",
-          "requires_php": "7.4",
-          "tested": "",
-          "sha256": "b9ec9370217379fa9470737622a6128528d722859939767729535be6fb32793f",
-          "size": 260772,
-          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/site-asset-toolkit-v0.8.1/site-asset-toolkit-0.8.1.zip",
-          "tag": "site-asset-toolkit-v0.8.1"
-        },
-        {
           "version": "0.8.2",
           "status": "active",
           "released": 1795184158,
@@ -670,5 +657,5 @@
       ]
     }
   ],
-  "generated": "2026-11-30T11:14:32Z"
+  "generated": "2026-11-30T11:14:34Z"
 }
