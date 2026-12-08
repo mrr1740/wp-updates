@@ -668,6 +668,30 @@
           "tag": "shared-inbox-v1.0.7"
         }
       ]
+    },
+    {
+      "type": "plugin",
+      "slug": "nexa-grid",
+      "name": "Nexa Grid（星際球卡・賽場拼圖風）",
+      "description": "Nexa 系列「星際球卡・賽場拼圖風」主題。深星空炭黑視覺、分類膠囊即時切換、發光美式球卡方陣（1200×630 完整圖零裁切）與右側賽場即時比分聯動看板；全數設定皆由自訂器調整，零寫死分類。",
+      "listed": true,
+      "latest": "1.1.0",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "status": "active",
+          "notes": "",
+          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/nexa-grid-v1.1.0/nexa-grid-1.1.0_.zip",
+          "sha256": "ed3161b895e203d164fe0380844e459a4a552129f6db4e1488d0884c7edfc66a",
+          "size": 474415,
+          "released": 1796751981,
+          "requires": "6.0",
+          "requires_php": "7.4",
+          "tested": "6.8",
+          "tag": "nexa-grid-v1.1.0",
+          "filename": "nexa-grid-1.1.0_星際球卡賽場拼圖風.zip"
+        }
+      ]
     }
   ],
   "generated": "2026-12-03T22:12:28Z"
