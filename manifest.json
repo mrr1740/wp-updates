@@ -672,30 +672,6 @@
     },
     {
       "type": "plugin",
-      "slug": "nexa-magazine",
-      "name": "Nexa Magazine（紅框畫報・時尚大刊風）",
-      "description": "Nexa 系列「紅框畫報・時尚大刊風」雜誌主題。滿寬置中襯線刊頭、鮮紅外框對開封面故事與期號翻頁器、1200×630 完整圖零裁切、新版比分串接與立體彩球；所有設定皆由自訂器調整，零寫死分類且不依賴任何外掛。",
-      "listed": true,
-      "latest": "1.1.0",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "status": "active",
-          "notes": "",
-          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/nexa-magazine-v1.1.0/nexa-magazine-1.1.0_.zip",
-          "sha256": "cffeed3dcf60d0ad567e200aa8b0b4747ce624c57f5834c4107a83b3d5366ed9",
-          "size": 441130,
-          "released": 1796751989,
-          "requires": "6.0",
-          "requires_php": "7.4",
-          "tested": "6.8",
-          "tag": "nexa-magazine-v1.1.0",
-          "filename": "nexa-magazine-1.1.0_紅框畫報時尚大刊風.zip"
-        }
-      ]
-    },
-    {
-      "type": "plugin",
       "slug": "nexa-play",
       "name": "Nexa Play（霓虹街頭・潮牌畫報風）",
       "description": "Nexa 系列「霓虹街頭・潮牌畫報風」頻道入口主題。酷黑網點街頭視覺、3D 疊卡抽卡輪盤主視覺、1200×630 完整圖零裁切、霓虹桃紅／潮黃／潮藍撞色；所有文字、顏色、區塊與順序皆可在自訂器調整。",
