@@ -669,30 +669,6 @@
           "tag": "shared-inbox-v1.0.7"
         }
       ]
-    },
-    {
-      "type": "plugin",
-      "slug": "content-hub",
-      "name": "Content Hub（極速快訊・三欄資訊風）",
-      "description": "「極速快訊・三欄資訊風」高密度入口 WordPress 主題。左雙欄頻道快搜目錄＋中欄紅標極速快訊互動焦點舞台（1200×630 完整圖零裁切、5 則快訊點擊聯動切換）＋右欄搜尋與熱門排行；全區塊與積木皆可由自訂器調整。",
-      "listed": true,
-      "latest": "3.12.0",
-      "versions": [
-        {
-          "version": "3.12.0",
-          "status": "active",
-          "notes": "",
-          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/content-hub-v3.12.0/-3.12.0_.zip",
-          "sha256": "f7ac6d3d9236ca2d2c624f286abab97b2529f8d1fdf03f9417e4623dad51e06f",
-          "size": 650596,
-          "released": 1796752019,
-          "requires": "6.0",
-          "requires_php": "7.4",
-          "tested": "6.6",
-          "tag": "content-hub-v3.12.0",
-          "filename": "內容中心主題-3.12.0_極速快訊三欄資訊風.zip"
-        }
-      ]
     }
   ],
   "generated": "2026-12-03T22:12:28Z"
