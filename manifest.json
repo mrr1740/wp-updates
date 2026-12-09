@@ -7,21 +7,8 @@
       "type": "plugin",
       "description": "歷史網址發現、資產修復、相關文章、分類標籤、入口頁與服務連線。",
       "listed": true,
-      "latest": "0.9.0",
+      "latest": "0.9.2",
       "versions": [
-        {
-          "version": "0.8.3",
-          "status": "active",
-          "released": 1796037272,
-          "notes": "",
-          "requires": "6.4",
-          "requires_php": "7.4",
-          "tested": "",
-          "sha256": "b14dcd73ac33ac265a700e0c2f49e0edaafddc2f6db2ab4a8ac203869718d7f1",
-          "size": 288625,
-          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/site-asset-toolkit-v0.8.3/site-asset-toolkit-0.8.3.zip",
-          "tag": "site-asset-toolkit-v0.8.3"
-        },
         {
           "version": "0.9.0",
           "status": "active",
@@ -34,6 +21,20 @@
           "size": 318093,
           "download_url": "https://github.com/mrr1740/wp-updates/releases/download/site-asset-toolkit-v0.9.0/site-asset-toolkit-0.9.0.zip",
           "tag": "site-asset-toolkit-v0.9.0"
+        },
+        {
+          "version": "0.9.2",
+          "status": "active",
+          "notes": "",
+          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/site-asset-toolkit-v0.9.2/-0.9.2.zip",
+          "sha256": "bd40c3f7be2866c83eb8e9c63d6c3303026fe2f6b214ac3cd4267d15b1f1ac37",
+          "size": 359096,
+          "released": 1796808023,
+          "requires": "6.4",
+          "requires_php": "7.4",
+          "tested": "",
+          "tag": "site-asset-toolkit-v0.9.2",
+          "filename": "歷史資產工作台-0.9.2.zip"
         }
       ]
     },
