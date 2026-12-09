@@ -672,30 +672,6 @@
     },
     {
       "type": "plugin",
-      "slug": "nexa-portal",
-      "name": "Nexa Portal（金耀門戶・旗艦入口風）",
-      "description": "Nexa 系列的「金耀門戶・旗艦入口風」綜合型主題。內建 Google Fonts 現代中文字體與比分等寬數字、單行雙層質感頁首、相容新版戰報的今日焦點比分條、互動式大頭條舞台（完整 1200×630 不裁圖零壓字＋右側縮圖即時切換）、立體彩球開獎、可自訂的多個分類區與左右側欄及五位置 CTA；所有欄位皆可於自訂器自由調整，不寫死任何分類。",
-      "listed": true,
-      "latest": "1.1.0",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "status": "active",
-          "notes": "",
-          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/nexa-portal-v1.1.0/nexa-portal-1.1.0_.zip",
-          "sha256": "d00064eb3abfdab6de125bdd311ea29e5b75918b550437b6a51cdb947eb66e91",
-          "size": 457333,
-          "released": 1796752004,
-          "requires": "6.0",
-          "requires_php": "7.4",
-          "tested": "6.8",
-          "tag": "nexa-portal-v1.1.0",
-          "filename": "nexa-portal-1.1.0_金耀門戶旗艦入口風.zip"
-        }
-      ]
-    },
-    {
-      "type": "plugin",
       "slug": "nexa-sports",
       "name": "Nexa Sports（熱血頭版・體育日報風）",
       "description": "Nexa 系列「熱血頭版・體育日報風」賽事資訊主題。青藍暖金報刊刊頭、互動頭版切換舞台、1200×630 完整戰報圖零裁切、新版比分串接與立體彩球開獎；全區塊可由自訂器調整，不依賴任何外掛。",
