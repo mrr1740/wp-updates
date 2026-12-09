@@ -672,30 +672,6 @@
     },
     {
       "type": "plugin",
-      "slug": "nexa-play",
-      "name": "Nexa Play（霓虹街頭・潮牌畫報風）",
-      "description": "Nexa 系列「霓虹街頭・潮牌畫報風」頻道入口主題。酷黑網點街頭視覺、3D 疊卡抽卡輪盤主視覺、1200×630 完整圖零裁切、霓虹桃紅／潮黃／潮藍撞色；所有文字、顏色、區塊與順序皆可在自訂器調整。",
-      "listed": true,
-      "latest": "1.3.0",
-      "versions": [
-        {
-          "version": "1.3.0",
-          "status": "active",
-          "notes": "",
-          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/nexa-play-v1.3.0/nexa-play-1.3.0_.zip",
-          "sha256": "d2fa50341b45eb72ce006095c9ef4a7e3cca8cb66a653212b0d56e7385e55d75",
-          "size": 381734,
-          "released": 1796751997,
-          "requires": "6.0",
-          "requires_php": "7.4",
-          "tested": "6.8",
-          "tag": "nexa-play-v1.3.0",
-          "filename": "nexa-play-1.3.0_霓虹街頭潮牌畫報風.zip"
-        }
-      ]
-    },
-    {
-      "type": "plugin",
       "slug": "nexa-portal",
       "name": "Nexa Portal（金耀門戶・旗艦入口風）",
       "description": "Nexa 系列的「金耀門戶・旗艦入口風」綜合型主題。內建 Google Fonts 現代中文字體與比分等寬數字、單行雙層質感頁首、相容新版戰報的今日焦點比分條、互動式大頭條舞台（完整 1200×630 不裁圖零壓字＋右側縮圖即時切換）、立體彩球開獎、可自訂的多個分類區與左右側欄及五位置 CTA；所有欄位皆可於自訂器自由調整，不寫死任何分類。",
