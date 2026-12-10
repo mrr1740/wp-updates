@@ -446,25 +446,12 @@
     },
     {
       "slug": "nexa-grid",
-      "name": "Nexa Grid",
+      "name": "Nexa Grid（星際球卡・賽場拼圖風）",
       "type": "theme",
       "description": "Nexa 系列的圖牆風主題。首頁方形圖牆（標題疊圖）與分類快速切換，頁首左上角收合選單或固定側欄二選一，固定 CTA（底部橫條／浮動按鈕、手機也固定），文章頁含目錄、作者、上一篇／下一篇，提供全寬／無側欄／著陸頁範本；所有文字、顏色、區塊都能在自訂器調整。",
       "listed": true,
-      "latest": "1.0.7",
+      "latest": "1.1.0",
       "versions": [
-        {
-          "version": "1.0.6",
-          "status": "active",
-          "released": 1794394713,
-          "notes": "",
-          "requires": "6.0",
-          "requires_php": "7.4",
-          "tested": "6.8",
-          "sha256": "d4a17fe25c4a40f1a0256b2c30a16b4e935dfd90e009fd8d65ec7e481cda6d22",
-          "size": 180396,
-          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/nexa-grid-v1.0.6/nexa-grid-1.0.6.zip",
-          "tag": "nexa-grid-v1.0.6"
-        },
         {
           "version": "1.0.7",
           "status": "active",
@@ -477,6 +464,20 @@
           "size": 192303,
           "download_url": "https://github.com/mrr1740/wp-updates/releases/download/nexa-grid-v1.0.7/nexa-grid-1.0.7.zip",
           "tag": "nexa-grid-v1.0.7"
+        },
+        {
+          "version": "1.1.0",
+          "status": "active",
+          "notes": "",
+          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/nexa-grid-v1.1.0/nexa-grid-1.1.0.zip",
+          "sha256": "ed3161b895e203d164fe0380844e459a4a552129f6db4e1488d0884c7edfc66a",
+          "size": 474415,
+          "released": 1796924486,
+          "requires": "6.0",
+          "requires_php": "7.4",
+          "tested": "6.8",
+          "tag": "nexa-grid-v1.1.0",
+          "filename": "nexa-grid-1.1.0_星際球卡賽場拼圖風.zip"
         }
       ]
     },
