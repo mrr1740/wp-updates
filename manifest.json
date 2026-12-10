@@ -338,25 +338,12 @@
     },
     {
       "slug": "nexa-portal",
-      "name": "Nexa Portal",
+      "name": "Nexa Portal（金耀門戶・旗艦入口風）",
       "type": "theme",
       "description": "Nexa 系列的入口網站風綜合型主題。今日焦點條、大頭條輪播、可自訂的多個分類輪播區、首頁／清單頁／文章頁可分開設定的左右側欄，以及五個位置的 CTA（可設定跟隨頁面捲動）；選用外掛時自動串接比分與開獎，不依賴任何外掛。",
       "listed": true,
-      "latest": "1.0.6",
+      "latest": "1.1.0",
       "versions": [
-        {
-          "version": "1.0.5",
-          "status": "active",
-          "released": 1794394962,
-          "notes": "",
-          "requires": "6.0",
-          "requires_php": "7.4",
-          "tested": "6.8",
-          "sha256": "1e2bd97ffaf676a258532ac479c9482cfa1bded223a434af0476ec1c27fc8fb7",
-          "size": 201182,
-          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/nexa-portal-v1.0.5/nexa-portal-1.0.5.zip",
-          "tag": "nexa-portal-v1.0.5"
-        },
         {
           "version": "1.0.6",
           "status": "active",
@@ -369,6 +356,20 @@
           "size": 213143,
           "download_url": "https://github.com/mrr1740/wp-updates/releases/download/nexa-portal-v1.0.6/nexa-portal-1.0.6.zip",
           "tag": "nexa-portal-v1.0.6"
+        },
+        {
+          "version": "1.1.0",
+          "status": "active",
+          "notes": "",
+          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/nexa-portal-v1.1.0/nexa-portal-1.1.0.zip",
+          "sha256": "d00064eb3abfdab6de125bdd311ea29e5b75918b550437b6a51cdb947eb66e91",
+          "size": 457333,
+          "released": 1796924522,
+          "requires": "6.0",
+          "requires_php": "7.4",
+          "tested": "6.8",
+          "tag": "nexa-portal-v1.1.0",
+          "filename": "nexa-portal-1.1.0_金耀門戶旗艦入口風.zip"
         }
       ]
     },
