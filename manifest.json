@@ -704,21 +704,8 @@
       "type": "plugin",
       "description": "每站一個的獨立收件外掛：接收收件程式送來的稿件、發布、更新同一篇、排程、回報狀態。只用本站收件金鑰驗證，不需要任何 AI 金鑰。",
       "listed": true,
-      "latest": "1.1.0",
+      "latest": "1.1.1",
       "versions": [
-        {
-          "version": "1.0.7",
-          "status": "active",
-          "released": 1796122304,
-          "notes": "",
-          "requires": "6.0",
-          "requires_php": "7.4",
-          "tested": "",
-          "sha256": "f700cdb4feabe7ef3f1320c6f8ec569e124c1ca28af8ce9488913ca02fa82601",
-          "size": 65868,
-          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/shared-inbox-v1.0.7/shared-inbox-1.0.7.zip",
-          "tag": "shared-inbox-v1.0.7"
-        },
         {
           "version": "1.1.0",
           "status": "active",
@@ -732,6 +719,20 @@
           "tested": "",
           "tag": "shared-inbox-v1.1.0",
           "filename": "共用收件-1.1.0.zip"
+        },
+        {
+          "version": "1.1.1",
+          "status": "active",
+          "notes": "",
+          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/shared-inbox-v1.1.1/shared-inbox-1.1.1.zip",
+          "sha256": "5e3951f2348c46af5f5584d436d6deff565af394e5ae613978835fbcf4b79181",
+          "size": 53322,
+          "released": 1797181961,
+          "requires": "6.0",
+          "requires_php": "7.4",
+          "tested": "",
+          "tag": "shared-inbox-v1.1.1",
+          "filename": "共用收件-1.1.1.zip"
         }
       ]
     }
