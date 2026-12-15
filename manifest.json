@@ -247,21 +247,8 @@
       "type": "theme",
       "description": "入口型（portal）WordPress 主題。首頁中間依序顯示前三大分類的最新文章（圖片＋標籤＋標題）與可自選分類的精選介紹區，手機／平板自動改為每 2 秒切換的輪播圖；右欄固定顯示搜尋、熱門標籤（自動偵測）、熱門文章、熱門清單；全站頁首固定，Logo 在左、右側為橫向捲動的大主題選單；全站附回到頂部按鈕。適合內容型入口網站、媒體站、多主題內容站使用。",
       "listed": true,
-      "latest": "3.12.0",
+      "latest": "3.14.0",
       "versions": [
-        {
-          "version": "3.11.5",
-          "status": "active",
-          "released": 1793048664,
-          "notes": "",
-          "requires": "6.0",
-          "requires_php": "7.4",
-          "tested": "6.6",
-          "sha256": "be5440a1ad89acfd594f2185ba398a830467b61ba50e78dbfb5144c96302bedb",
-          "size": 380821,
-          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/content-hub-v3.11.5/content-hub-3.11.5.zip",
-          "tag": "content-hub-v3.11.5"
-        },
         {
           "version": "3.12.0",
           "status": "active",
@@ -275,6 +262,20 @@
           "tested": "6.6",
           "tag": "content-hub-v3.12.0",
           "filename": "內容中心主題-3.12.0_極速快訊三欄資訊風.zip"
+        },
+        {
+          "version": "3.14.0",
+          "status": "active",
+          "notes": "",
+          "download_url": "https://github.com/mrr1740/wp-updates/releases/download/content-hub-v3.14.0/content-hub-3.14.0.zip",
+          "sha256": "a9976176d6e1f5da97bb1432ce135f25cf47b84a13003b116275cb549bd80dae",
+          "size": 949636,
+          "released": 1797364645,
+          "requires": "6.0",
+          "requires_php": "7.4",
+          "tested": "6.6",
+          "tag": "content-hub-v3.14.0",
+          "filename": "內容中心主題-3.14.0_極速快訊三欄資訊風.zip"
         }
       ]
     },
